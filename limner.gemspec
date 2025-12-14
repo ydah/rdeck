@@ -36,7 +36,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "google-apis-drive_v3", "~> 0.50"
   spec.add_dependency "googleauth", "~> 1.8"
   spec.add_dependency "thor", "~> 1.3"
-  spec.add_dependency "commonmarker", "~> 1.0"
+  spec.add_dependency "commonmarker", ">= 1", "< 3"
   spec.add_dependency "listen", "~> 3.8"
   spec.add_dependency "ruby-vips", "~> 2.2"
   spec.add_dependency "pstore", "~> 0.1"
