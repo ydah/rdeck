@@ -26,7 +26,7 @@ Gem::Specification.new do |spec|
   spec.executables = spec.files.grep(%r{\Aexe/}) { |f| File.basename(f) }
   spec.require_paths = ['lib']
 
-  spec.add_dependency 'commonmarker', '~> 2.6'
+  spec.add_dependency 'commonmarker', '>= 2.6', '< 4.0'
   spec.add_dependency 'google-apis-drive_v3', '~> 0.76'
   spec.add_dependency 'google-apis-slides_v1', '~> 0.31'
   spec.add_dependency 'googleauth', '~> 1.16'
