@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>rdeck</title>
+  <path fill="#a6213e" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
+  <path fill="#d83b7f" d="M3 27 22 4h36l19 23-37-12Z"/>
+  <path fill="#7b181c" d="M9 60 3 27l15 28 22 23Z"/>
+  <path fill="#d12961" d="m71 60 6-33-15 28-22 23Z"/>
+  <path d="M22 26h36v23H22z M40 49v7M31 56h18 M28 33h1M35 33h1" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
