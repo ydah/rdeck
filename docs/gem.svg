@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>rdeck</title>
-  <path fill="#a6213e" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#d83b7f" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#7b181c" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#d12961" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M22 26h36v23H22z M40 49v7M31 56h18 M28 33h1M35 33h1" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>rdeck — A deck of slides</title>
+  <g transform="rotate(-19 50 50)"><rect fill="#E65A4D" x="9" y="19" width="64" height="52" rx="6"/></g>
+  <g transform="rotate(-6 50 50)"><rect fill="#FAB332" x="15" y="24" width="67" height="53" rx="5"/></g>
+  <g transform="rotate(9 50 50)"><rect fill="#2774D0" x="21" y="30" width="70" height="52" rx="6"/><rect fill="#D4F3FF" x="28" y="37" width="56" height="38" rx="2"/><path fill="#1BA287" d="M34 70 47 48 55 61 65 52 79 70Z"/><ellipse fill="#FFBB38" cx="72" cy="45" rx="5" ry="5"/></g>
 </svg>
